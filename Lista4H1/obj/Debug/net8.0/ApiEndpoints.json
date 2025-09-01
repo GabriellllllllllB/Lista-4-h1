@@ -1,0 +1,128 @@
+[
+  {
+    "ContainingType": "Lista4H1.Controllers.PessoaController",
+    "Method": "Adicionar",
+    "RelativePath": "api/Pessoa/adicionar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pessoa",
+        "Type": "Lista4H1.Models.Pessoa",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Lista4H1.Controllers.PessoaController",
+    "Method": "Atualizar",
+    "RelativePath": "api/Pessoa/atualizar/{dados}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dados",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "pessoa",
+        "Type": "Lista4H1.Models.Pessoa",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Lista4H1.Controllers.PessoaController",
+    "Method": "BuscarPessoaPeloCPF",
+    "RelativePath": "api/Pessoa/Buscar pessoa pelo CPF/{dados}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dados",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Lista4H1.Controllers.PessoaController",
+    "Method": "BuscarPessoasComIMCBom",
+    "RelativePath": "api/Pessoa/Buscar pessoas com IMC bom",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Lista4H1.Controllers.PessoaController",
+    "Method": "BuscarPessoasPeloNome",
+    "RelativePath": "api/Pessoa/Buscar pessoas pelo nome/{dados}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dados",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Lista4H1.Controllers.PessoaController",
+    "Method": "BuscarTodasAsPessoas",
+    "RelativePath": "api/Pessoa/Buscar todas as pessoas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Lista4H1.Controllers.PessoaController",
+    "Method": "Deletar",
+    "RelativePath": "api/Pessoa/deletar/{dados}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dados",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Lista4H1.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Lista4H1.WeatherForecast, Lista4H1, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
